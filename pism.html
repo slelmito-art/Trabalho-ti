@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Questões PISM 2020 - Matemática</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .questao {
+      background: #fff;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: relative;
+    }
+    .gabarito {
+      display: none;
+      margin-top: 10px;
+      padding: 10px;
+      background: #e3f7e3;
+      border-left: 5px solid #2e7d32;
+      border-radius: 5px;
+    }
+    .icone {
+      cursor: pointer;
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      font-size: 20px;
+      color: #444;
+    }
+    .icone:hover {
+      color: #2e7d32;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Questões de Matemática - PISM 2020</h1>
+
+  <!-- Questão 11 -->
+  <div class="questao">
+    <p><strong>Questão 11 (Objetiva):</strong> Sejam A o conjunto formado pelos números pares do intervalo 
+    <code>[10√2, 20√3]</code> e B o conjunto formado pelos múltiplos de 3 do intervalo 
+    <code>[5√3, 10√5]</code>. Quantos elementos possui o conjunto B \ A?</p>
+    <ul>
+      <li>3</li>
+      <li>4</li>
+      <li>5</li>
+      <li>7</li>
+      <li>9</li>
+    </ul>
+    <span class="icone" onclick="mostrarGabarito(this)">👁</span>
+    <div class="gabarito"><strong>Gabarito:</strong> 5.</div>
+  </div>
+
+  <!-- Questão 12 -->
+  <div class="questao">
+    <p><strong>Questão 12 (Objetiva):</strong> No plano cartesiano, considere os gráficos das funções f(x) e g(x). 
+    O intervalo real de valores de x que satisfazem f(x)·g(x) &gt; 0 é:</p>
+    <ul>
+      <li>x &lt; -2 ou 1 &le; x &lt; 4</li>
+      <li>x ≤ 1 ou 2 ≤ x ≤ 4</li>
+      <li>x ≥ 1 ou x &lt; -4</li>
+      <li>x ≤ -2 ou 1 ≤ x ≤ 4</li>
+      <li>x &gt; 1 ou 2 ≤ x ≤ 4</li>
+    </ul>
+    <span class="icone" onclick="mostrarGabarito(this)">👁</span>
+    <div class="gabarito"><strong>Gabarito:</strong> x ≤ -2 ou 1 ≤ x ≤ 4.</div>
+  </div>
+
+  <!-- Questão 13 -->
+  <div class="questao">
+    <p><strong>Questão 13 (Objetiva):</strong> Uma peça de dominó é formada por dois quadrados de mesma dimensão, 
+    um subdividido em quadrados e o outro em triângulos. A fração da área pintada de cinza em relação à área total é:</p>
+    <ul>
+      <li>50/100</li>
+      <li>51/100</li>
+      <li>52/100</li>
+      <li>54/100</li>
+      <li>79/100</li>
+    </ul>
+    <span class="icone" onclick="mostrarGabarito(this)">👁</span>
+    <div class="gabarito"><strong>Gabarito:</strong> 79/100.</div>
+  </div>
+
+  <!-- Questão Discursiva 1 -->
+  <div class="questao">
+    <p><strong>Questão 1 (Discursiva):</strong> Um tanque é abastecido por uma torneira e o volume de água em milhares 
+    de litros é dado por V(t) = 3t + 13, onde t é o tempo em horas. No instante T o tanque atinge sua capacidade máxima 
+    e passa a esvaziar segundo V(t) = -2t + 58. </p>
+    <p>A) Calcule a capacidade máxima do tanque.</p>
+    <p>B) Em quanto tempo o tanque ficará vazio após a abertura do registro?</p>
+    <span class="icone" onclick="mostrarGabarito(this)">👁</span>
+    <div class="gabarito"><strong>Gabarito:</strong> 
+      A) Capacidade máxima: 58 mil litros.<br>
+      B) Esvaziamento em 29 horas.
+    </div>
+  </div>
+
+  <!-- Questão Discursiva 2 -->
+  <div class="questao">
+    <p><strong>Questão 2 (Discursiva):</strong> No plano cartesiano, estão representadas as funções 
+    f(x) = (2x)/(x²+1) e g(x) = ax + b, com coeficiente angular 2/3. O retângulo ABCD tem vértices A e B no eixo x e C, D 
+    nos gráficos de f e g com ordenada 2. Calcule a área do retângulo.</p>
+    <span class="icone" onclick="mostrarGabarito(this)">👁</span>
+    <div class="gabarito"><strong>Gabarito:</strong> Área = 12 km².</div>
+  </div>
+
+  <!-- Questão Discursiva 3 -->
+  <div class="questao">
+    <p><strong>Questão 3 (Discursiva - Adaptada):</strong> Resolva a inequação: 
+    <code>(x² - 4)(x - 1) &gt; 0</code>. Represente a solução no conjunto dos números reais.</p>
+    <span class="icone" onclick="mostrarGabarito(this)">👁</span>
+    <div class="gabarito"><strong>Gabarito:</strong> Solução: (-∞, -2) ∪ (1, ∞).</div>
+  </div>
+
+  <!-- Questão Discursiva 4 -->
+  <div class="questao">
+    <p><strong>Questão 4 (Discursiva - Adaptada):</strong> Em uma progressão geométrica de razão 2, o primeiro termo 
+    é 3. Determine o 8º termo e a soma dos 8 primeiros termos.</p>
+    <span class="icone" onclick="mostrarGabarito(this)">👁</span>
+    <div class="gabarito"><strong>Gabarito:</strong> 8º termo = 384. Soma = 765.</div>
+  </div>
+
+  <script>
+    function mostrarGabarito(el) {
+      const gabarito = el.nextElementSibling;
+      gabarito.style.display = (gabarito.style.display === "block") ? "none" : "block";
+    }
+  </script>
+
+</body>
+  </html>
